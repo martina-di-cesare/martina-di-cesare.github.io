@@ -286,6 +286,7 @@ main { padding-block: 44px 64px; }
   text-align: right;
 }
 .entry-links { margin: 4px 0 0; font-size: 15px; }
+.entry-summary { margin: 6px 0 0; font-size: 15.5px; max-width: 46em; }
 .entry-links a { margin-right: 10px; }
 .me { font-weight: 700; color: var(--text); }
 .tag {
